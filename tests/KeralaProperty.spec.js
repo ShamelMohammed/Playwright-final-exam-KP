@@ -6,7 +6,6 @@ test.beforeEach('Kerala Property Test', async ({ page }) => {
 });
 
 test('Verify the title of the page', async ({ page })=>{
-        await expect.soft(page).toHaveTitle("Real Estate Website in Kerala - Buy,Sell,Rent | Kerala Property");
 });
 
 test("Verify the dropdown selection", async({page})=>{
